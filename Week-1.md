@@ -10,4 +10,15 @@
 
 The main activities in this phase will include a Project Presentation and discussions about the existing problem.
 
-In this phase, we will try to understand the e
+The Project lead will present to team members what is expected as an outcome of the project. 
+The main aim here is to understand the current problems faced by merchants, team members, and developers.
+
+***
+
+## Outcome
+
+* Team members have a thorough understanding of the project and expected deliverables.
+* Identify specific stakeholder groups for Week 2.
+Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
+
+Stakeholders will be interviewed in week two of the project.
