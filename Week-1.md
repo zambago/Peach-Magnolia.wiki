@@ -18,7 +18,7 @@ The main aim here is to understand the current problems faced by merchants, team
 ## Outcome
 
 * Team members have a thorough understanding of the project and expected deliverables.
-* Identify specific stakeholder groups for Week 2.
+* Identify specific stakeholder groups for **Week 2**.
 Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
 
 Stakeholders will be interviewed in week two of the project.
