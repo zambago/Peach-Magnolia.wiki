@@ -21,4 +21,4 @@ NB: Only a low fidelity prototype is required in this phase.
 
 ## Outcome
 
-* Prototypes with metric for measuring success.
+* Prototypes with metrics for measuring success.
