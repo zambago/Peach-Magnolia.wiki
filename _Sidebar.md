@@ -6,4 +6,4 @@
  * [Week 4](week4)
  * [Week 5](week5)
  * [Week 6](week6)
-[Contact](contact)
+* [Contact](contact)
