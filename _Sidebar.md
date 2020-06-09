@@ -1,5 +1,5 @@
 * [Home](home)
-* [Project Schedule](timeline)
+* [Project Schedule](Schedule)
  * [Week 1](Week-1)
  * [Week 2](Week-2)
  * [Week 3](Week-3)
