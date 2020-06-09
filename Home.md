@@ -14,8 +14,8 @@ We believe that by providing an improved structure to the information meant for 
 ## Project Team
 
 To successfully implement this project, we need the commitment of selected team members. We will also need access to interview merchants, developers, and team members to better understand their needs. We will have monthly Check-ins with the leadership team.
-**Phase 1** (Peach Magnolia): Initial Interviews, user journeys, developing points of view, and low fidelity prototypes. These will be presented in June.
-**Phase 2**(Blue Magnolia): Based on the outcomes from Phase 1, priority will be given to the implementation of a solution that will be completed by the end of this year.
+1. **Phase 1** (Peach Magnolia): Initial Interviews, user journeys, developing points of view, and low fidelity prototypes. These will be presented in June.
+2. **Phase 2**(Blue Magnolia): Based on the outcomes from Phase 1, priority will be given to the implementation of a solution that will be completed by the end of this year.
 
 Below are the selected team members:
 
@@ -29,8 +29,8 @@ Below are the selected team members:
 ## Approach to Solving Problem
 
 We will implement user-centered design processes, specifically design thinking to approach the research and design of solutions.
+![Design thinking process](https://ibb.co/SwrT79T)
 
-![Design thinking process](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.interaction-design.org%2Fliterature%2Farticle%2Fwhat-is-design-thinking-and-why-is-it-so-popular&psig=AOvVaw1Wqz9pNCkZjYQ-QYRzEHbi&ust=1591793315796000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDfmKzi9OkCFQAAAAAdAAAAABAD)
 
 
 
