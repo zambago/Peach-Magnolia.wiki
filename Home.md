@@ -29,7 +29,7 @@ Below are the selected team members:
 ## Approach to Solving Problem
 
 We will implement user-centered design processes, specifically design thinking to approach the research and design of solutions.
-![Design thinking process](https://ibb.co/SwrT79T)
+![](https://public-media.interaction-design.org/images/ux-daily/58089e358c6d5.jpg)
 
 
 
