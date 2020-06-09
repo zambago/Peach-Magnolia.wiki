@@ -41,13 +41,13 @@ _### Image courtesy https://www.interaction-design.org/_
 * In this phase, we engage and discuss with the user about his current experiences and motivations. This will be through conducting interviews that allow us to understand our merchants, developers, and team members better.
 At the end of this phase, we will meet to brainstorm and discuss the key learnings from the interviews conducted with a particular user group.
 
-**## Define:**
+## **Define**:
 
 * Using information from the interviews and our improved understanding of users’ needs and frustrations we will define Point of Views.
 * While we might have several Point of Views depending on how well we conduct interviews in stage 1, teams will be required to select a single POV which will serve as a base for developing user stories.
 * Teams will also define metrics that will be used for measuring user stories.
 
-**## Ideate:**
+## **Ideate**:
 
 * Teams will discuss and challenge any current assumptions made before interviews and look for alternative ways to solve the issues highlighted through the process of generating ideas to possible solutions.
 * In this phase, we encourage “outside-the-box” ideas. The aim is to generate a large number of ideas.
