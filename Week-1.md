@@ -1,1 +1,1 @@
-Week 1 Activities
+# Team Introduction and Identifying Stakeholders
