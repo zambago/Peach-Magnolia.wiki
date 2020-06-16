@@ -7,5 +7,5 @@ We have broken down this project into activities that range from;
 * Prototyping
 * Presenting Prototypes to stakeholders
 
-For detailed activities, please visit the navigation menu for each week.
+For details about activities, please visit the navigation menu.
 
