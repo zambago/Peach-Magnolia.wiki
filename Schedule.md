@@ -1,4 +1,4 @@
-We have broken down this project into weekly activities that range from;
+We have broken down this project into activities that range from;
 * Identifying stakeholders
 * Scheduling interviews
   * Understanding and Validating Problem statements through interviews
