@@ -1,9 +1,9 @@
-# Testing
+# Testing and Refining Prototypes
 
 ***
 
-## Duration: 5 days
-## Dates: Monday 20th July till Friday 24th July
+## Duration: 2 Weeks
+## Dates: Monday 31st August till Friday 11th September
 
 ***
 ## **Description of main activities**
