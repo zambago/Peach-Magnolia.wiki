@@ -2,8 +2,8 @@
 
 ***
 
-## Duration: 5 days
-## Dates: Monday 29th June till Friday 3rd July
+## Duration: 2 weeks
+## Dates: Monday 20th July till Friday 31st July
 
 ***
 ## **Description of main activities**
@@ -23,5 +23,6 @@
 
 * Unpack interviews
 * Formulate POVs
-* Develop User Journeys for POVs
+* Develop User Stories for POVs
+* Develop User Journey Maps
 
