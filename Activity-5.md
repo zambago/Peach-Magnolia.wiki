@@ -2,8 +2,8 @@
 
 ***
 
-## Duration: 5 days
-## Dates: Monday 13th July till Friday 17th July
+## Duration: 2 Weeks
+## Dates: Monday 17th August till Friday 28th August
 
 ***
 ## **Description of main activities**
