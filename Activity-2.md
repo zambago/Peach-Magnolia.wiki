@@ -3,8 +3,8 @@ This is perhaps one of the most important part of this project. During this phas
 
 ***
 
-## Duration: 5 days
-## Dates: Monday 22nd June till Friday 26th June
+## Duration: 3 Weeks
+## Dates: Monday 26th June till Friday 17th July
 
 ***
 ## **Description of main activities**
