@@ -2,8 +2,8 @@
 
 ***
 
-## Duration: 5 days
-## Dates: Monday 15th June till Friday 19th June
+## Duration: 2 Weeks
+## Dates: Monday 15th June till Friday 26th June
 
 ***
 ## **Description of main activities**
@@ -18,7 +18,8 @@ The main aim here is to understand the current problems faced by merchants, team
 ## Outcome
 
 * Team members have a thorough understanding of the project and expected deliverables.
-* Identify specific stakeholder groups for **Week 2**.
+* Identify specific stakeholder groups for **Activity 2**.
 Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
 
-Stakeholders will be interviewed in week two of the project.
+Identified stakeholders will be interviewed.
+
