@@ -28,7 +28,7 @@ The main aim here is to understand the current problems faced by merchants, team
 4. Identity 10 Staff Members (Vuyelwa)
 
 * A good way to identify relevant merchants will be to look at Freshdesk and identify those who are always sending tickets through to support.
-* Once these have been identified
+* Once these have been identified you can fill out [this document in the drive](https://docs.google.com/document/d/1JeC708eghB9W28G5OLip8QMrfKxnv-_7rSk8k0HrGMI/edit)
 
 ***
 The Identified stakeholders will be interviewed in the following weeks.
