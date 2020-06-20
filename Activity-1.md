@@ -19,7 +19,17 @@ The main aim here is to understand the current problems faced by merchants, team
 
 * Team members have a thorough understanding of the project and expected deliverables.
 * Identify specific stakeholder groups for **Activity 2**.
-Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
+* Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
 
-Identified stakeholders will be interviewed.
+***
+## Groups
+1. Identity 10 SMEs (Nii)
+2. Corporate 10 Merchants ( Millicent and Chantelle)
+3. Identity 10 Developers (Kinsley)
+4. Identity 10 Staff Members (Vuyelwa)
+
+A good way to identify relevant merchants will be to look at Freshdesk and identify those who are always sending tickets through to support. 
+
+***
+The Identified stakeholders will be interviewed in the following weeks.
 
