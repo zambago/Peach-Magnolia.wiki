@@ -1,5 +1,4 @@
 # Team Introduction and Identifying Stakeholders
-
 ***
 
 ## Duration: 2 Weeks
@@ -22,14 +21,20 @@ The main aim here is to understand the current problems faced by merchants, team
 * Stakeholders include merchants (SME's and Corporate Merchants), Developers, and Team members.
 
 ***
-## Groups
+## Working Groups
 1. Identity 10 SMEs (Nii)
 2. Corporate 10 Merchants ( Millicent and Chantelle)
 3. Identity 10 Developers (Kinsley)
 4. Identity 10 Staff Members (Vuyelwa)
 
-A good way to identify relevant merchants will be to look at Freshdesk and identify those who are always sending tickets through to support. 
+* A good way to identify relevant merchants will be to look at Freshdesk and identify those who are always sending tickets through to support.
+* Once these have been identified
 
 ***
 The Identified stakeholders will be interviewed in the following weeks.
+
+***
+
+## Resources
+Google Drive: [Here is the project folder in the drive](https://drive.google.com/drive/folders/17NZExeCUcWm98dvP1FD9FGRcufx3cx91?usp=sharing)
 
