@@ -23,7 +23,7 @@ The main aim here is to understand the current problems faced by merchants, team
 ***
 ## Working Groups
 1. Identity 10 SMEs (Nii)
-2. Corporate 10 Merchants ( Millicent and Chantelle)
+2. Identify Corporate 10 Merchants ( Millicent and Chantelle)
 3. Identity 10 Developers (Kinsley)
 4. Identity 10 Staff Members (Vuyelwa)
 
