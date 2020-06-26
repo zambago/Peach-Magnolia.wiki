@@ -11,7 +11,7 @@ This is perhaps one of the most important part of this project. During this phas
 
 We will design interview questions aimed at validating our problem statement and eliciting further information from the relevant stakeholder group.
 Interviews are preferred because they give us the opportunity to probe and ask further questions from stakeholders immediately if there is something we need further clarification on.
-* Complete this document with your [https://docs.google.com/document/d/18qz4UEz494Ei_JHVdnlKwgkX2fhHax-I7GkdIP-t5dg/edit](interview questions)
+* Complete this document with your [interview questions](https://docs.google.com/document/d/18qz4UEz494Ei_JHVdnlKwgkX2fhHax-I7GkdIP-t5dg/edit)
 
 ***
 
