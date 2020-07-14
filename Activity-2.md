@@ -11,7 +11,10 @@ This is perhaps one of the most important part of this project. During this phas
 
 We will design interview questions aimed at validating our problem statement and eliciting further information from the relevant stakeholder group.
 Interviews are preferred because they give us the opportunity to probe and ask further questions from stakeholders immediately if there is something we need further clarification on.
-* Complete this document with your [interview questions](https://docs.google.com/document/d/18qz4UEz494Ei_JHVdnlKwgkX2fhHax-I7GkdIP-t5dg/edit)
+* Interview protocol and questions here [interview questions](https://docs.google.com/spreadsheets/d/1aOAv85rGO8tti4_NEHIitGuaK1ZhdMiMzSiMtzqB5dI/edit#gid=0
+* Merchant list here [Merchant List](https://docs.google.com/spreadsheets/d/1aOAv85rGO8tti4_NEHIitGuaK1ZhdMiMzSiMtzqB5dI/edit#gid=0
+* SME Merchant list here [SME Merchant List](https://docs.google.com/spreadsheets/d/1moFCP1Vt3VNduGslIU72WYZWWrlXBM7WONODjZm52Os/edit#gid=0
+
 
 ***
 
